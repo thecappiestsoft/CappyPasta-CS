@@ -1,4 +1,4 @@
-// Treść kursu KapiPasta - C# (PL). Format opisany w README.md -> "Edycja treści".
+// Treść kursu CappyPasta - C# (PL). Format opisany w README.md -> "Edycja treści".
 // Kod C# zapisujemy jako c`...` (String.raw), więc \n w kodzie zostaje dosłownie \n.
 // Po zmianach uruchom: node tools/build.js
 
@@ -136,7 +136,7 @@ Console.WriteLine("Tego już nie zobaczysz");`, scene: { s: 'err', err: 'DivideB
    { t: 'quiz', l: 1, q: 'Który klawisz w Visual Studio ustawia <b>punkt przerwania</b> w bieżącej linii?', opts: ['F9', 'F5', 'F11', 'F2'], a: 0, why: 'F9 – punkt przerwania, F10/F11 – kroki w debugerze.' },
    { t: 'quiz', l: 2, q: 'Program kompiluje się, ale w trakcie działania zatrzymuje się z komunikatem <code>DivideByZeroException</code>. Jaki to rodzaj błędu?', opts: ['Błąd wykonania (wyjątek)', 'Błąd kompilacji', 'Błąd logiczny', 'Błąd składni'], a: 0, why: 'Wyjątek pojawia się dopiero podczas działania programu.' },
    { t: 'quiz', l: 2, q: 'Co się stanie po próbie uruchomienia tego programu?', code: c`Console.WriteLine("Kapi")
-Console.WriteLine("Pasta");`, opts: ['Kompilator zgłosi błąd i program w ogóle się nie uruchomi', 'Program wypisze Kapi i Pasta', 'Program wypisze Kapi, a potem zgłosi wyjątek', 'Program wypisze KapiPasta w jednej linii'], a: 0, compiles: false, why: 'Brak średnika to błąd składni. Wykrywa go kompilator, zanim program się uruchomi – nie wykona się żadna linia.' },
+Console.WriteLine("Pasta");`, opts: ['Kompilator zgłosi błąd i program w ogóle się nie uruchomi', 'Program wypisze Kapi i Pasta', 'Program wypisze Kapi, a potem zgłosi wyjątek', 'Program wypisze CappyPasta w jednej linii'], a: 0, compiles: false, why: 'Brak średnika to błąd składni. Wykrywa go kompilator, zanim program się uruchomi – nie wykona się żadna linia.' },
    { t: 'quiz', l: 3, q: 'Czym różni się kompilator od interpretera?', opts: ['Kompilator tłumaczy cały program przed uruchomieniem, interpreter wykonuje go na bieżąco', 'Interpreter jest zawsze szybszy od kompilatora', 'Kompilator działa tylko w Visual Studio Code', 'Nie ma różnicy'], a: 0, why: 'Dlatego błędy składni w C# widzimy przed uruchomieniem programu.' },
    { t: 'bug', l: 3, q: 'Program działa, ale wypisuje zły wynik (błąd logiczny). Pole kwadratu o boku 4 to 16. Kliknij linię z błędem.', code: c`int bok = 4;
 int pole = bok + bok;
@@ -200,7 +200,7 @@ Console.WriteLine($"{imie} ma {pomarancze} pomarańcze");`, hint: 'Użyj interpo
 <li><code>string</code> – tekst w <b>cudzysłowie</b>: <code>"Kapi"</code> (to typ referencyjny, ale używamy go jak prostego).</li></ul>
 <p><b>Literały</b> to wartości wpisane wprost w kod. Ich typ zależy od zapisu: <code>5</code> → int, <code>5L</code> → long, <code>5.0</code> → double, <code>5.0f</code> → float, <code>5.0m</code> → decimal, <code>'5'</code> → char, <code>"5"</code> → string.</p>
 <p><b>Stała</b> (<code>const</code>) to wartość, której nie można zmienić: <code>const double VAT = 0.23;</code>. Próba zmiany kończy się błędem kompilacji.</p>`,
-  more: `<p>Zakresy typów sprawdzisz przez <code>int.MaxValue</code>, <code>long.MaxValue</code> itd. Gdy wynik nie mieści się w <code>int</code>, liczba „przekręca się” jak licznik: <code>int.MaxValue + 1</code> w zmiennej daje −2147483648 (przepełnienie). W polskiej wersji Windows liczby z przecinkiem mogą być wypisywane z <b>przecinkiem</b> (3,14) – w KapiPasta używamy kropki, jak w kulturze niezmiennej (InvariantCulture).</p>`,
+  more: `<p>Zakresy typów sprawdzisz przez <code>int.MaxValue</code>, <code>long.MaxValue</code> itd. Gdy wynik nie mieści się w <code>int</code>, liczba „przekręca się” jak licznik: <code>int.MaxValue + 1</code> w zmiennej daje −2147483648 (przepełnienie). W polskiej wersji Windows liczby z przecinkiem mogą być wypisywane z <b>przecinkiem</b> (3,14) – w CappyPasta używamy kropki, jak w kulturze niezmiennej (InvariantCulture).</p>`,
   ex: [
    { code: c`int pomarancze = 12;
 long ziarenka = 3000000000L;
@@ -283,7 +283,7 @@ else
   ] },
  { id: 'wejscie', title: 'Wejście i wyjście w konsoli',
   theory: `<p><code>Console.ReadLine()</code> czeka, aż użytkownik wpisze linię i naciśnie Enter, a potem zwraca ją jako <b>string</b>. Liczby trzeba więc zamienić: <code>int a = int.Parse(Console.ReadLine());</code>.</p>
-<p>W KapiPasta dane wejściowe wpisujesz w polu <b>„Dane wejściowe”</b> – każda linia to jedno wywołanie <code>ReadLine()</code>.</p>
+<p>W CappyPasta dane wejściowe wpisujesz w polu <b>„Dane wejściowe”</b> – każda linia to jedno wywołanie <code>ReadLine()</code>.</p>
 <p>Formatowanie wyniku:</p>
 <ul><li><code>$"{x:F2}"</code> – 2 miejsca po przecinku, <code>{x:N0}</code> – separator tysięcy, <code>{x:D3}</code> – zera wiodące (007),</li>
 <li><code>$"{nazwa,10}"</code> – pole o szerokości 10 (wyrównanie do prawej), <code>{nazwa,-10}</code> – do lewej,</li>
@@ -355,7 +355,7 @@ string s = "Ka" + "pi";
 s += "Pasta";
 Console.WriteLine(s);
 Console.WriteLine(Math.Pow(2, 10) + " " + Math.Sqrt(81) + " " + Math.Round(3.14159, 2));`, lvl: 2,
-     scene: { s: 'cards', items: [['punkty += 5', '15'], ['punkty *= 2', '30'], ['punkty--', '29'], ['"Ka" + "pi" + "Pasta"', '"KapiPasta"', 'sklejanie']], cap: 'Każda karta to jedna operacja – Kapi pokazuje wartość po jej wykonaniu.' } },
+     scene: { s: 'cards', items: [['punkty += 5', '15'], ['punkty *= 2', '30'], ['punkty--', '29'], ['"Ka" + "pi" + "Pasta"', '"CappyPasta"', 'sklejanie']], cap: 'Każda karta to jedna operacja – Kapi pokazuje wartość po jej wykonaniu.' } },
   ],
   tasks: [
    { t: 'quiz', l: 1, q: 'Co wypisze program?', code: c`Console.WriteLine(7 / 2);`, opts: ['3', '3.5', '4', '3,5'], a: 0, out: true, why: 'Oba argumenty są int, więc dzielenie jest całkowite.' },

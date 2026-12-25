@@ -396,9 +396,9 @@ Console.WriteLine(ladne);`, lvl: 2,
      scene: { s: 'cards', items: [['sb.Append(1)', '"1"'], ['sb.Append(" -> ")', '"1 -> "'], ['...', '"1 -> 2 -> 3 -> 4 -> 5"'], ['char.ToUpper(\'k\') + "api"', '"Kapi"']], cap: 'StringBuilder to zeszyt Kapi: dopisuje kolejne kawałki, zamiast za każdym razem przepisywać wszystko od nowa.' } },
   ],
   tasks: [
-   { t: 'quiz', l: 1, q: 'Co wypisze program?', code: c`string s = "KapiPasta";
+   { t: 'quiz', l: 1, q: 'Co wypisze program?', code: c`string s = "CappyPasta";
 Console.WriteLine(s.Length);
-Console.WriteLine(s[4]);`, opts: ['9\nP', '9\na', '8\nP', '10\nP'], a: 0, out: true, why: 'Tekst ma 9 znaków; znak o indeksie 4 to piąty znak – P.' },
+Console.WriteLine(s[4]);`, opts: ['10\ny', '10\np', '9\ny', '11\ny'], a: 0, out: true, why: 'Tekst ma 10 znaków; znak o indeksie 4 to piąty znak – y.' },
    { t: 'quiz', l: 1, q: 'Co wypisze program?', code: c`string s = "kapi";
 s.ToUpper();
 Console.WriteLine(s);`, opts: ['kapi', 'KAPI', 'Kapi', 'Błąd'], a: 0, out: true, why: 'string jest niezmienny – wynik ToUpper() nie został przypisany do s.' },
@@ -556,7 +556,7 @@ class Kalkulator
     public static int Dodaj(int a, int b, int c) => a + b + c;
     public static string Dodaj(string a, string b) => a + b;
 }`,
-     scene: { s: 'cards', items: [['Dodaj(2, 3)', '5', '(int, int)'], ['Dodaj(2.5, 3.1)', '5.6', '(double, double)'], ['Dodaj(1, 2, 3)', '6', '(int, int, int)'], ['Dodaj("Kapi", "Pasta")', '"KapiPasta"', '(string, string)']], cap: 'Kapi ma cztery przepisy o tej samej nazwie. Po składnikach (typach argumentów) poznaje, którego użyć.' } },
+     scene: { s: 'cards', items: [['Dodaj(2, 3)', '5', '(int, int)'], ['Dodaj(2.5, 3.1)', '5.6', '(double, double)'], ['Dodaj(1, 2, 3)', '6', '(int, int, int)'], ['Dodaj("Kapi", "Pasta")', '"CappyPasta"', '(string, string)']], cap: 'Kapi ma cztery przepisy o tej samej nazwie. Po składnikach (typach argumentów) poznaje, którego użyć.' } },
   ],
   tasks: [
    { t: 'quiz', l: 1, q: 'Co to jest przeciążanie metod?', opts: ['Kilka metod o tej samej nazwie i różnych parametrach', 'Metoda, która wywołuje samą siebie', 'Metoda z bardzo długim kodem', 'Metoda bez parametrów'], a: 0, why: 'Kompilator rozróżnia przeciążenia po liczbie i typach parametrów.' },

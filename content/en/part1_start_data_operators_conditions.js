@@ -123,7 +123,7 @@ Console.WriteLine("You won't see this");`, cap: 'The program compiled without er
    { q: 'What is <b>IL</b> in .NET?', opts: ['Intermediate code produced by the C# compiler', 'The processor’s machine code', 'A .cs source code file', 'A kind of compile error'], why: 'The compiler produces IL, and the JIT turns it into machine code at run time.' },
    { q: 'Which Visual Studio key sets a <b>breakpoint</b> on the current line?', why: 'F9 – breakpoint, F10/F11 – debugger steps.' },
    { q: 'The program compiles, but while running it stops with <code>DivideByZeroException</code>. What kind of error is it?', opts: ['A runtime error (exception)', 'A compile error', 'A logic error', 'A syntax error'], why: 'An exception appears only while the program is running.' },
-   { q: 'What happens when you try to run this program?', opts: ['The compiler reports an error and the program does not run at all', 'The program prints Kapi and Pasta', 'The program prints Kapi and then throws an exception', 'The program prints KapiPasta on one line'], why: 'A missing semicolon is a syntax error. The compiler finds it before the program runs – no line is executed.' },
+   { q: 'What happens when you try to run this program?', opts: ['The compiler reports an error and the program does not run at all', 'The program prints Kapi and Pasta', 'The program prints Kapi and then throws an exception', 'The program prints CappyPasta on one line'], why: 'A missing semicolon is a syntax error. The compiler finds it before the program runs – no line is executed.' },
    { q: 'How does a compiler differ from an interpreter?', opts: ['A compiler translates the whole program before running it, an interpreter executes it on the fly', 'An interpreter is always faster than a compiler', 'A compiler only works in Visual Studio Code', 'There is no difference'], why: 'That is why we see C# syntax errors before the program runs.' },
    { q: 'The program runs but prints a wrong result (a logic error). The area of a square with side 4 is 16. Click the line with the bug.', code: c`int side = 4;
 int area = side + side;
@@ -173,7 +173,7 @@ Console.WriteLine($"{name} has {oranges} oranges");`, hint: 'Use interpolation: 
 <li><code>string</code> – text in <b>double quotes</b>: <code>"Kapi"</code> (a reference type, but we use it like a simple one).</li></ul>
 <p><b>Literals</b> are values written directly in code. Their type depends on how they are written: <code>5</code> → int, <code>5L</code> → long, <code>5.0</code> → double, <code>5.0f</code> → float, <code>5.0m</code> → decimal, <code>'5'</code> → char, <code>"5"</code> → string.</p>
 <p>A <b>constant</b> (<code>const</code>) is a value that cannot be changed: <code>const double VAT = 0.23;</code>. Trying to change it is a compile error.</p>`,
-  more: `<p>You can check type ranges with <code>int.MaxValue</code>, <code>long.MaxValue</code> etc. When a result does not fit in an <code>int</code>, the number “wraps around” like a counter: <code>int.MaxValue + 1</code> stored in a variable gives −2147483648 (overflow). On a Windows system with, e.g., Polish settings, decimal numbers may be printed with a <b>comma</b> (3,14) – KapiPasta uses a dot, like the invariant culture.</p>`,
+  more: `<p>You can check type ranges with <code>int.MaxValue</code>, <code>long.MaxValue</code> etc. When a result does not fit in an <code>int</code>, the number “wraps around” like a counter: <code>int.MaxValue + 1</code> stored in a variable gives −2147483648 (overflow). On a Windows system with, e.g., Polish settings, decimal numbers may be printed with a <b>comma</b> (3,14) – CappyPasta uses a dot, like the invariant culture.</p>`,
   ex: [
    { code: c`int oranges = 12;
 long seeds = 3000000000L;
@@ -242,7 +242,7 @@ else
   ] },
  wejscie: { title: 'Console input and output',
   theory: `<p><code>Console.ReadLine()</code> waits until the user types a line and presses Enter, then returns it as a <b>string</b>. Numbers must therefore be converted: <code>int a = int.Parse(Console.ReadLine());</code>.</p>
-<p>In KapiPasta you type input in the <b>“Input data”</b> field – each line is one <code>ReadLine()</code> call.</p>
+<p>In CappyPasta you type input in the <b>“Input data”</b> field – each line is one <code>ReadLine()</code> call.</p>
 <p>Formatting the output:</p>
 <ul><li><code>$"{x:F2}"</code> – 2 decimal places, <code>{x:N0}</code> – thousands separator, <code>{x:D3}</code> – leading zeros (007),</li>
 <li><code>$"{name,10}"</code> – a field 10 characters wide (right-aligned), <code>{name,-10}</code> – left-aligned,</li>
@@ -296,7 +296,7 @@ Console.WriteLine(points);
 string s = "Ka" + "pi";
 s += "Pasta";
 Console.WriteLine(s);
-Console.WriteLine(Math.Pow(2, 10) + " " + Math.Sqrt(81) + " " + Math.Round(3.14159, 2));`, scene: { items: [['points += 5', '15'], ['points *= 2', '30'], ['points--', '29'], ['"Ka" + "pi" + "Pasta"', '"KapiPasta"', 'joining']] }, cap: 'Each card is one operation – Kapi shows the value after it.' },
+Console.WriteLine(Math.Pow(2, 10) + " " + Math.Sqrt(81) + " " + Math.Round(3.14159, 2));`, scene: { items: [['points += 5', '15'], ['points *= 2', '30'], ['points--', '29'], ['"Ka" + "pi" + "Pasta"', '"CappyPasta"', 'joining']] }, cap: 'Each card is one operation – Kapi shows the value after it.' },
   ],
   tasks: [
    { q: 'What will the program print?', why: 'Both operands are int, so the division is integer division.' },

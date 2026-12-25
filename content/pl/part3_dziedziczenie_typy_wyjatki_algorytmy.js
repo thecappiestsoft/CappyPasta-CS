@@ -835,7 +835,7 @@ catch (FormatException) { Console.WriteLine("To nie liczba"); }`, hint: 'throw n
 <li><code>File.WriteAllLines(sciezka, linie)</code>, <code>File.Exists(sciezka)</code>, <code>File.Delete(sciezka)</code>.</li></ul>
 <p>Dla dużych plików używa się strumieni: <code>StreamWriter</code> (zapis) i <code>StreamReader</code> (odczyt linia po linii). Zamykamy je blokiem <code>using</code>, który automatycznie wywoła <code>Dispose()</code> – nawet przy wyjątku.</p>
 <p>Brak pliku przy odczycie kończy się wyjątkiem <code>FileNotFoundException</code>.</p>
-<p>W KapiPasta pliki są wirtualne – istnieją tylko w pamięci, w trakcie działania programu.</p>`,
+<p>W CappyPasta pliki są wirtualne – istnieją tylko w pamięci, w trakcie działania programu.</p>`,
   ex: [
    { code: c`using System.IO;
 

@@ -752,7 +752,7 @@ catch (FormatException) { Console.WriteLine("Not a number"); }`, hint: 'throw ne
 <li><code>File.WriteAllLines(path, lines)</code>, <code>File.Exists(path)</code>, <code>File.Delete(path)</code>.</li></ul>
 <p>For large files we use streams: <code>StreamWriter</code> (writing) and <code>StreamReader</code> (reading line by line). We close them with a <code>using</code> block, which calls <code>Dispose()</code> automatically – even on an exception.</p>
 <p>Reading a missing file ends with a <code>FileNotFoundException</code>.</p>
-<p>In KapiPasta files are virtual – they exist only in memory while the program runs.</p>`,
+<p>In CappyPasta files are virtual – they exist only in memory while the program runs.</p>`,
   ex: [
    { code: c`using System.IO;
 

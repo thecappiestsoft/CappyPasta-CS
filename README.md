@@ -1,10 +1,10 @@
-# KapiPasta - C# 🦫
+# CappyPasta - C# 🦫
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiPasta – C# na CappySoft.pl](https://cappysoft.pl/2026/11/29/kapipasta-cs/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – C# na CappySoft.pl](https://cappysoft.pl/2026/11/29/kapipasta-cs/)
 
-Aplikacja do nauki C# i WPF z grywalizacją i kapibarą Kapi. Wygląda jak IDE – do wyboru **Visual Studio** albo **Visual Studio Code** – ma 15 działów, 50 lekcji i 600 zadań (PL + EN). Kod uczniów uruchamia się naprawdę, w przeglądarce, przez własny interpreter **KapiSharp**, a aplikacje okienkowe – przez symulator **KapiWPF** (XAML + code-behind).
+Aplikacja do nauki C# i WPF z grywalizacją i kapibarą Kapi. Wygląda jak IDE – do wyboru **Visual Studio** albo **Visual Studio Code** – ma 15 działów, 50 lekcji i 600 zadań (PL + EN). Kod uczniów uruchamia się naprawdę, w przeglądarce, przez własny interpreter **CappySharp**, a aplikacje okienkowe – przez symulator **CappyWPF** (XAML + code-behind).
 
-Siostrzana aplikacja: **KapiPasta - Python** (ta sama kapibara, ten sam system XP, odznak i panelu nauczyciela).
+Siostrzana aplikacja: **CappyPasta - Python** (ta sama kapibara, ten sam system XP, odznak i panelu nauczyciela).
 
 To statyczna strona: bez serwera, bez bazy i bez kroku budowania w przeglądarce. Wystarczy GitHub Pages.
 
@@ -16,8 +16,8 @@ To statyczna strona: bez serwera, bez bazy i bez kroku budowania w przeglądarce
 
 - **Etapy nauki:** 🌱 Odkrywca, 🚀 Praktyk, 🏆 Mistrz – uczeń widzi zadania do wybranego poziomu.
 - **40 zadań w każdym dziale:** 15 podstawowych + 15 średnich + 10 zaawansowanych. Odkrywca rozwiązuje 15, Praktyk 30, Mistrz 40 – i z tego dostaje **ocenę działu 1–6** (patrz niżej).
-- **Klimaty grywalizacji:** 🏴‍☠️ Piraci, 🍝 Kuchnia KapiPasta, 🦸 Superbohaterowie (nazwy rozdziałów, poziomów, kapelusz Kapi, dekoracje).
-- **Wygląd IDE:** Visual Studio (menu, pasek narzędzi z ▶ KapiPasta, Eksplorator rozwiązań, Lista błędów, Konsola debugowania) albo VS Code (pasek aktywności, Eksplorator, Terminal, niebieski pasek stanu). Jasny/ciemny motyw – przełącznik z samymi ikonami.
+- **Klimaty grywalizacji:** 🏴‍☠️ Piraci, 🍝 Kuchnia CappyPasta, 🦸 Superbohaterowie (nazwy rozdziałów, poziomów, kapelusz Kapi, dekoracje).
+- **Wygląd IDE:** Visual Studio (menu, pasek narzędzi z ▶ CappyPasta, Eksplorator rozwiązań, Lista błędów, Konsola debugowania) albo VS Code (pasek aktywności, Eksplorator, Terminal, niebieski pasek stanu). Jasny/ciemny motyw – przełącznik z samymi ikonami.
 - **Typy zadań:** quiz „co wypisze program” (opcje sprawdzone przez uruchomienie kodu), uzupełnianie luk, znajdowanie błędu (kliknięcie linii), pisanie kodu z testami, zadania WPF (okno sprawdzane automatycznie).
 - **Przykłady:** każdy z animowaną sceną z Kapi i przyciskiem ▶ Uruchom; przykłady WPF otwierają działające okno.
 - **Piaskownica:** Console (z `Console.ReadLine`) i WPF (XAML + C#).
@@ -32,13 +32,13 @@ index.html                  ← strona startowa (GitHub Pages serwuje ją z kata
 css/
   styles.css                ← cały wygląd: IDE (.ide-vs/.ide-vscode × .light/.dark), klimaty, konsole, sceny, okna WPF
 js/
-  cs/lexer.js               ← KapiSharp: tokeny, literały, interpolacja
-  cs/parser.js              ← KapiSharp: drzewo składni (top-level statements i klasyczny Main)
-  cs/runtime.js             ← KapiSharp: typy, konwersje, przeciążanie, dziedziczenie, wyjątki
+  cs/lexer.js               ← CappySharp: tokeny, literały, interpolacja
+  cs/parser.js              ← CappySharp: drzewo składni (top-level statements i klasyczny Main)
+  cs/runtime.js             ← CappySharp: typy, konwersje, przeciążanie, dziedziczenie, wyjątki
   cs/builtins.js            ← Console, Math, Convert, string, StringBuilder, kolekcje, LINQ, File, DateTime…
   cs/check.js               ← analiza statyczna (CS0103, CS0161, CS0128, CS0246…)
-  wpf.js                    ← KapiWPF: parser XAML, kontrolki, binding, style, zdarzenia, animacje, 3D, strony
-  wpf-render.js             ← KapiWPF: rysowanie okien w HTML/SVG/canvas
+  wpf.js                    ← CappyWPF: parser XAML, kontrolki, binding, style, zdarzenia, animacje, 3D, strony
+  wpf-render.js             ← CappyWPF: rysowanie okien w HTML/SVG/canvas
   data/course.js            ← WYGENEROWANE przez tools/build.js (lekcje PL+EN, odpowiedzi zaplombowane) – nie edytuj ręcznie
   seal.js                   ← „plomba” na odpowiedzi: skróty do sprawdzania + zakodowane teksty (też w build.js)
   i18n.js                   ← teksty interfejsu PL/EN, nazwy poziomów w klimatach, odznaki, podpowiedzi do błędów
@@ -53,9 +53,9 @@ content/
   pl/part5_*.js             ← zadania dodatkowe do wszystkich działów (PL + EN w jednym pliku) i nowe lekcje
   en/part*.js               ← tłumaczenie EN (nadpisuje pola wersji PL)
 tools/
-  cs.js                     ← ładuje KapiSharp i KapiWPF w Node (te same pliki co w przeglądarce)
+  cs.js                     ← ładuje CappySharp i CappyWPF w Node (te same pliki co w przeglądarce)
   build.js                  ← sprawdza CAŁĄ treść (uruchamia każdy przykład i rozwiązanie) i generuje js/data/course.js
-  bundle.js                 ← skleja wszystko w jeden plik dist/kapipasta-csharp.html (opcjonalnie)
+  bundle.js                 ← skleja wszystko w jeden plik dist/cappypasta-csharp.html (opcjonalnie)
 .github/workflows/verify.yml ← CI: przy każdym pushu sprawdza treść kursu
 ```
 
@@ -160,9 +160,9 @@ Każda scena przyjmuje `cap` (podpis). Pozostałe pola zależą od typu – najl
 
 `content/en/*.js` wypełnia `TR.ch[idRozdziału]` i `TR.les[idLekcji]`. Wpisujesz tylko pola, które się zmieniają (`title`, `theory`, `q`, `why`, `code`, `opts`, `start`, `sol`, `tests`, `ui`…). Reszta (`a`, `line`, `l`, `t`…) jest brana z wersji polskiej. Tablice `ex` i `tasks` muszą mieć tę samą długość co w PL (puste `{}` = bez zmian), inaczej `build.js` zgłosi błąd. Wersja angielska jest weryfikowana tak samo jak polska.
 
-## Interpreter KapiSharp – zakres
+## Interpreter CappySharp – zakres
 
-Silniki pochodzą ze wspólnego modułu **KapiCode**; wersję i skróty plików zapisuje `kapicode.json`. Poprawki wprowadzaj w KapiCode, a tu podmień kopię: `node tools/podmien.js <folder tej aplikacji>` (uruchamiane w folderze KapiCode).
+Silniki pochodzą ze wspólnego modułu **CappyCode**; wersję i skróty plików zapisuje `cappycode.json`. Poprawki wprowadzaj w CappyCode, a tu podmień kopię: `node tools/podmien.js <folder tej aplikacji>` (uruchamiane w folderze CappyCode).
 
 Obsługuje podzbiór C# 12 potrzebny w kursie: top-level statements i klasyczny `Main`, typy proste (w tym `long`, `decimal`, `char`, `byte`, nullable), `var`, interpolację z formatami (`F2`, `N2`, `X2`, wyrównanie), wszystkie operatory, `if/switch` (także wyrażenia `switch` i wzorce), pętle, tablice (1D, 2D, poszarpane), metody (przeciążanie, `ref/out/params`, parametry domyślne, funkcje lokalne, lambdy), klasy, konstruktory, właściwości, `static`, dziedziczenie, `virtual/override/new`, `abstract`, interfejsy, `enum`, `struct`, wyjątki (własne też), `List/Dictionary/Queue/Stack/HashSet`, LINQ, `StringBuilder`, `File`, `StreamReader/Writer` (pliki wirtualne), `Random`, `DateTime`.
 
@@ -170,7 +170,7 @@ Błędy wyglądają jak w Visual Studio (`CS0103`, `CS0029`, `CS0266`, `CS1002`,
 
 To **nie** jest pełny kompilator .NET – programy spoza zakresu kursu mogą zgłosić „nieobsługiwaną konstrukcję”.
 
-## Symulator KapiWPF – zakres
+## Symulator CappyWPF – zakres
 
 XAML: `Window`, `Page`, `Frame`, panele (`Grid`, `StackPanel`, `WrapPanel`, `DockPanel`, `Canvas`, `Border`, `ScrollViewer`), kontrolki (`Button`, `TextBlock`, `Label`, `TextBox`, `PasswordBox`, `CheckBox`, `RadioButton`, `Slider`, `ProgressBar`, `ComboBox`, `ListBox`, `TabControl`, `Image`, `Menu`, `Expander`…), kształty i pędzle (gradienty), `Binding` (`ElementName`, `DataContext`, `StringFormat`, `Mode`, konwertery `IValueConverter`), style z wyzwalaczami, zasoby, `Storyboard` / `DoubleAnimation` / `ColorAnimation`, transformacje, `Viewport3D` (kamera, światła, siatki, obrót), `DispatcherTimer`, `MessageBox`, `ShowDialog()` / `Show()`, nawigacja stron.
 
@@ -211,7 +211,7 @@ Pełna ochrona wymaga serwera: odpowiedzi tylko na serwerze (sprawdzanie przez A
 ## Jeden plik
 
 ```bash
-node tools/build.js && node tools/bundle.js   # → dist/kapipasta-csharp.html
+node tools/build.js && node tools/bundle.js   # → dist/cappypasta-csharp.html
 ```
 
 ## Licencja

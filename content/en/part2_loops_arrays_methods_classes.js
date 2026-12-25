@@ -300,7 +300,7 @@ string nice = char.ToUpper(name[0]) + name.Substring(1);
 Console.WriteLine(nice);`, cap: "StringBuilder is Kapi's notebook: it keeps appending new pieces instead of rewriting everything each time." },
   ],
   tasks: [
-   { q: 'What will the program print?', why: 'The text has 9 characters; the character at index 4 is the fifth one – P.' },
+   { q: 'What will the program print?', why: 'The text has 10 characters; the character at index 4 is the fifth one – y.' },
    { q: 'What will the program print?', opts: ['kapi', 'KAPI', 'Kapi', 'An error'], why: 'string is immutable – the result of ToUpper() was not assigned to s.' },
    { q: 'What will the program print?', code: c`string s = "watermelon";
 Console.WriteLine(s.Substring(2, 3));
@@ -435,7 +435,7 @@ class Calculator
     public static double Add(double a, double b) => a + b;
     public static int Add(int a, int b, int c) => a + b + c;
     public static string Add(string a, string b) => a + b;
-}`, scene: { items: [['Add(2, 3)', '5', '(int, int)'], ['Add(2.5, 3.1)', '5.6', '(double, double)'], ['Add(1, 2, 3)', '6', '(int, int, int)'], ['Add("Kapi", "Pasta")', '"KapiPasta"', '(string, string)']] }, cap: 'Kapi has four recipes with the same name. He knows which one to use by looking at the ingredients (argument types).' },
+}`, scene: { items: [['Add(2, 3)', '5', '(int, int)'], ['Add(2.5, 3.1)', '5.6', '(double, double)'], ['Add(1, 2, 3)', '6', '(int, int, int)'], ['Add("Kapi", "Pasta")', '"CappyPasta"', '(string, string)']] }, cap: 'Kapi has four recipes with the same name. He knows which one to use by looking at the ingredients (argument types).' },
   ],
   tasks: [
    { q: 'What is method overloading?', opts: ['Several methods with the same name and different parameters', 'A method that calls itself', 'A method with very long code', 'A method without parameters'], why: 'The compiler tells overloads apart by the number and types of parameters.' },
