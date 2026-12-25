@@ -1,6 +1,6 @@
 # CappyPasta - C# 🦫
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – C# na CappySoft.pl](https://cappysoft.pl/2026/11/29/kapipasta-cs/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – C# na CappySoft.pl](https://cappysoft.pl/2026/11/29/cappypasta-cs/)
 
 Aplikacja do nauki C# i WPF z grywalizacją i kapibarą Kapi. Wygląda jak IDE – do wyboru **Visual Studio** albo **Visual Studio Code** – ma 15 działów, 50 lekcji i 600 zadań (PL + EN). Kod uczniów uruchamia się naprawdę, w przeglądarce, przez własny interpreter **CappySharp**, a aplikacje okienkowe – przez symulator **CappyWPF** (XAML + code-behind).
 
