@@ -1,7 +1,7 @@
 {
   "name": "cappypasta-cs",
   "productName": "CappyPasta-CS",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Kurs C# pod INF.04, który wygląda jak Visual Studio: 600 zadań, konsola i okna WPF, panel nauczyciela. Za darmo, w przeglądarce.",
   "main": "main.js",
